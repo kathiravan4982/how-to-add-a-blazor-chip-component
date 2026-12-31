@@ -2,7 +2,7 @@
 
 ## Overview
 
-This sample demonstrates how to add and configure the Syncfusion [Blazor Chips](https://www.syncfusion.com/blazor-components/blazor-chips) component in a Blazor WebAssembly application. The application displays a collection of chips with multiple selection, deletion, images, leading text, and a built-in outline style. It also handles chip click events and displays a message when a user interacts with a chip.
+This sample demonstrates how to add and configure the Syncfusion [Blazor Chips](https://www.syncfusion.com/blazor-components/blazor-chips) component in a standalone Blazor WebAssembly application. The application displays a collection of chips with multiple selection, deletion, images, leading text, and a built-in outline style. It also handles chip click events and displays a message when a user interacts with a chip.
 
 ## Key Features
 
