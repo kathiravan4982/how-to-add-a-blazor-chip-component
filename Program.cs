@@ -1,4 +1,4 @@
-using GettingStarted.Client;
+using GettingStarted;
 using Microsoft.AspNetCore.Components.Web;
 using Microsoft.AspNetCore.Components.WebAssembly.Hosting;
 using Syncfusion.Blazor;
